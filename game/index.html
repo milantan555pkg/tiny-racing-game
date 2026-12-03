@@ -1,0 +1,25 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Ember Circuit — a top-down grand prix</title>
+<style>
+  html, body { margin: 0; padding: 0; background: #10131a; min-height: 100%; }
+  body { display: flex; flex-direction: column; align-items: center; justify-content: center;
+    font-family: system-ui, -apple-system, sans-serif; color: #b9bec9; }
+  h1 { color: #ffc531; font-size: 20px; margin: 14px 0 8px; letter-spacing: 2px; }
+  canvas { display: block; background: #548c39; border: 2px solid #2a2e36; border-radius: 6px;
+    max-width: 96vw; max-height: 82vh; width: auto; height: auto; }
+  p { margin: 10px 0 16px; font-size: 14px; }
+  #status { position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0 0 0 0); }
+</style>
+</head>
+<body>
+<h1>EMBER CIRCUIT</h1>
+<canvas id="game" width="1280" height="720"></canvas>
+<p>↑/W accelerate &nbsp;·&nbsp; ↓/S brake &amp; reverse &nbsp;·&nbsp; ←/→ steer &nbsp;·&nbsp; SHIFT drift &nbsp;·&nbsp; P pause &nbsp;·&nbsp; R restart &nbsp;·&nbsp; M mute</p>
+<div id="status" role="status" aria-live="polite"></div>
+<script type="module" src="./src/main.js"></script>
+</body>
+</html>
